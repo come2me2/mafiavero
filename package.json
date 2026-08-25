@@ -1,0 +1,8 @@
+{
+  "name": "mafiavero",
+  "private": true,
+  "description": "Static landing for Mafia Vero. Built for ONREZA static deploy.",
+  "scripts": {
+    "build": "sh -c 'rm -rf dist && mkdir -p dist && cp index.html dist/ && cp -R css js assets dist/'"
+  }
+}

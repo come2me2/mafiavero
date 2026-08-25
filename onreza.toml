@@ -1,0 +1,9 @@
+[project]
+name = "mafiavero"
+
+[build]
+command = "npm run build"
+output_dirs = ["dist"]
+
+[deploy]
+compute = "static"
